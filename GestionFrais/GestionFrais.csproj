@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{737426CD-B073-4E60-92CD-2374DBB6C22A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>GestionFrais</RootNamespace>
+    <AssemblyName>GestionFrais</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.4.0\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.font_asian, Version=9.2.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.font-asian.9.2.0\lib\net461\itext.font_asian.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.4, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13.4\lib\net461\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.SQLite, Version=1.0.119.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.119.0\lib\net46\System.Data.SQLite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.SQLite.EF6, Version=1.0.119.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.EF6.1.0.119.0\lib\net46\System.Data.SQLite.EF6.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.SQLite.Linq, Version=1.0.119.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.Linq.1.0.119.0\lib\net46\System.Data.SQLite.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing.Common, Version=9.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Drawing.Common.9.0.7\lib\net462\System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdministrateurForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdministrateurForm.Designer.cs">
+      <DependentUpon>AdministrateurForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AjouterClasse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AjouterClasse.Designer.cs">
+      <DependentUpon>AjouterClasse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AjouterEleve.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AjouterEleve.Designer.cs">
+      <DependentUpon>AjouterEleve.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AjouterUserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AjouterUserForm.Designer.cs">
+      <DependentUpon>AjouterUserForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BaseDeDonnee.cs" />
+    <Compile Include="BieuvenueForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BieuvenueForm.Designer.cs">
+      <DependentUpon>BieuvenueForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ContenatEleveForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ContenatEleveForm.Designer.cs">
+      <DependentUpon>ContenatEleveForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ElèveForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ElèveForm.Designer.cs">
+      <DependentUpon>ElèveForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ImprimerToutService.cs" />
+    <Compile Include="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModifierEleve.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModifierEleve.Designer.cs">
+      <DependentUpon>ModifierEleve.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModifierPaiement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModifierPaiement.Designer.cs">
+      <DependentUpon>ModifierPaiement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ParamettreForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ParamettreForm.Designer.cs">
+      <DependentUpon>ParamettreForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PortailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PortailForm.Designer.cs">
+      <DependentUpon>PortailForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PramettreForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PramettreForm.Designer.cs">
+      <DependentUpon>PramettreForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PrincipalForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrincipalForm.Designer.cs">
+      <DependentUpon>PrincipalForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PrintPaiementService.cs" />
+    <Compile Include="ListePaiement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ListePaiement.Designer.cs">
+      <DependentUpon>ListePaiement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TrancheForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TrancheForm.Designer.cs">
+      <DependentUpon>TrancheForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UtilisateurForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UtilisateurForm.Designer.cs">
+      <DependentUpon>UtilisateurForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AdministrateurForm.resx">
+      <DependentUpon>AdministrateurForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AjouterClasse.resx">
+      <DependentUpon>AjouterClasse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AjouterEleve.resx">
+      <DependentUpon>AjouterEleve.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AjouterUserForm.resx">
+      <DependentUpon>AjouterUserForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BieuvenueForm.resx">
+      <DependentUpon>BieuvenueForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ContenatEleveForm.resx">
+      <DependentUpon>ContenatEleveForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ElèveForm.resx">
+      <DependentUpon>ElèveForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ListePaiement.resx">
+      <DependentUpon>ListePaiement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModifierEleve.resx">
+      <DependentUpon>ModifierEleve.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModifierPaiement.resx">
+      <DependentUpon>ModifierPaiement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ParamettreForm.resx">
+      <DependentUpon>ParamettreForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PortailForm.resx">
+      <DependentUpon>PortailForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PramettreForm.resx">
+      <DependentUpon>PramettreForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrincipalForm.resx">
+      <DependentUpon>PrincipalForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="TrancheForm.resx">
+      <DependentUpon>TrancheForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UtilisateurForm.resx">
+      <DependentUpon>UtilisateurForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Ce projet fait référence à des packages NuGet qui sont manquants sur cet ordinateur. Utilisez l'option de restauration des packages NuGet pour les télécharger. Pour plus d'informations, consultez http://go.microsoft.com/fwlink/?LinkID=322105. Le fichier manquant est : {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.119.0\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.119.0\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
+  <Import Project="..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.119.0\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets" Condition="Exists('..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.119.0\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets')" />
+  <PropertyGroup>
+    <PreBuildEvent>taskkill /F /IM GestionFrais.exe &gt; nul 2&gt;&amp;1 || exit /B 0
+</PreBuildEvent>
+  </PropertyGroup>
+</Project>
